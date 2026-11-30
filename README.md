@@ -1,12 +1,11 @@
 <div align="center">
   <h3>Fabio Matsumoto</h3>
-  <p style="font-size: 1rem; color: #666; font-style: italic;">Senior Fullstack Engineer · Tech Lead 💻</p>
+  <i>Senior Fullstack Engineer · Tech Lead 💻</i>
 </div>
 
 ### About me 👋🏻
 
 - 5+ years experience as fullstack software engineer
-
   - **Serasa Experian**: one of Brazil's leading data-tech companies, providing solutions for credit analysis, fraud prevention, identity verification, and financial intelligence.
     **100M+ registered consumers**, **7.7M+ daily CPF and CNPJ queries.**, **94M monthly page views** on `serasa.com.br`
 
