@@ -1,20 +1,19 @@
-# Hi there! 👋
+<div align="center">
+  <h3>Fabio Matsumoto</h3>
+  <p style="font-size: 1rem; color: #666; font-style: italic;">Senior Fullstack Engineer · Tech Lead 💻</p>
+</div>
 
-<h2 align="left">I'm Fabio Matsumoto — Full-Stack Software Engineer | Lead</h2>
+### About me 👋🏻
 
-Welcome to my GitHub profile!
+- 5+ years experience as fullstack software engineer
 
-## 👋🏻 About me
-
-- 5+ years experience as software engineer
   - **Serasa Experian**: one of Brazil's leading data-tech companies, providing solutions for credit analysis, fraud prevention, identity verification, and financial intelligence.
-  **100M+ registered consumers**, **7.7M+ daily CPF and CNPJ queries.**, **94M monthly page views** on `serasa.com.br`
+    **100M+ registered consumers**, **7.7M+ daily CPF and CNPJ queries.**, **94M monthly page views** on `serasa.com.br`
+
   - **Stefanini Group**: A Brazilian-founded global technology group working with more than **2,000 clients in over 100 countries**, supported by 23 delivery centers across five continents.
-  Currently working as a Tech Lead on the **NIU Unified Commerce Platform**, a retail technology ecosystem that integrates point of sale (POS), e-commerce, and back-office operations into a unified solution.
+    Currently working as a Tech Lead on the **NIU Unified Commerce Platform**, a retail technology ecosystem that integrates point of sale (POS), e-commerce, and back-office operations into a unified solution.
 
----
-
-## 📫 Connect with me
+<br>
 
 <div align="center">
   <a href="https://matsuf.dev" target="_blank">
@@ -27,10 +26,9 @@ Welcome to my GitHub profile!
     <img src="https://img.shields.io/badge/fabio.matsumoto.dev%40gmail.com-1B2632?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
+<br>
 
----
-
-## 📊 GitHub Statistics
+### 📊 GitHub Statistics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=blueberry&locale=en&hide_border=false&username=hitmain13" height="150" alt="GitHub stats" />
